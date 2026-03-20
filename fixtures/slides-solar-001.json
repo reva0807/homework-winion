@@ -1,0 +1,32 @@
+{
+  "title": "Solar System Project",
+  "source_type": "google_slides",
+  "student_grade_level": "4",
+  "instructions": [
+    "Create at least three slides.",
+    "Explain your topic with facts."
+  ],
+  "sections": [
+    {
+      "type": "slide",
+      "title": "Slide 1",
+      "content": "The solar system has the sun and eight planets.",
+      "slide_number": 1
+    },
+    {
+      "type": "slide",
+      "title": "Slide 2",
+      "content": "Earth is the third planet from the sun and it has one moon.",
+      "slide_number": 2
+    },
+    {
+      "type": "slide",
+      "title": "Slide 3",
+      "content": "Jupiter is the biggest planet. It is a gas giant and it has many moons.",
+      "slide_number": 3
+    }
+  ],
+  "metadata": {
+    "fixture": true
+  }
+}

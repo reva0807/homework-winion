@@ -1,0 +1,24 @@
+{
+  "title": "Animal Report",
+  "source_type": "google_doc",
+  "student_grade_level": "3",
+  "instructions": [
+    "Write three facts about your animal.",
+    "Use complete sentences."
+  ],
+  "sections": [
+    {
+      "type": "instructions",
+      "title": "Assignment Directions",
+      "content": "Write three facts about your animal and use complete sentences."
+    },
+    {
+      "type": "paragraph",
+      "title": "Student Response",
+      "content": "My animal is the sea turtle. Sea turtles can live for many years and they spend most of their life in the ocean. They come to land to lay eggs. I think they are interesting because they travel very far."
+    }
+  ],
+  "metadata": {
+    "fixture": true
+  }
+}
